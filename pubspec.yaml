@@ -41,6 +41,7 @@ dependencies:
   roundcheckbox: ^2.0.5
   flutter_screenutil: ^5.9.3
   flutter_bloc: ^9.1.1
+  flutter_native_splash: ^2.4.8
 
 dev_dependencies:
   flutter_test:
