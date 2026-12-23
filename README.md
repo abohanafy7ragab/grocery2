@@ -18,3 +18,5 @@
 <img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/77e18068-b8d1-4dd9-abc8-2ff7b79b0895" />
 # filters screen
 <img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/03b21aaf-2d2f-4062-b32c-ed44b78f987c" />
+# order accepted screen
+<img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/9abd5282-d2a1-4efc-a377-fa7e381e9811" />
