@@ -20,3 +20,5 @@
 <img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/03b21aaf-2d2f-4062-b32c-ed44b78f987c" />
 # order accepted screen
 <img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/9abd5282-d2a1-4efc-a377-fa7e381e9811" />
+# order feiled 
+<img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/70c144a1-6897-4ccd-b868-1b930c623c90" />

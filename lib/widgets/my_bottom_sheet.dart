@@ -1,12 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:grocery/screens/order_accepted_screen.dart';
+import 'dart:math';
+
+import 'package:grocery/widgets/order_feiled_dialog.dart';
 
 class MyBottomSheet extends StatelessWidget {
   const MyBottomSheet({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final random = Random();
+
+    int randomBetween(int min, int max) {
+      return min + random.nextInt(max - min + 1);
+    }
+
     return Container(
       // height: 531.h,
       decoration: BoxDecoration(
@@ -19,7 +28,7 @@ class MyBottomSheet extends StatelessWidget {
       child: Padding(
         padding: EdgeInsets.only(top: 30.h, right: 25.w, left: 25.w),
         child: Column(
-          // mainAxisSize: MainAxisSize.values(),
+          mainAxisSize: MainAxisSize.min,
           children: [
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -185,11 +194,17 @@ class MyBottomSheet extends StatelessWidget {
             SizedBox(height: 26.5.h),
             GestureDetector(
               onTap: () {
+                randomBetween(1, 2)==1?
                 Navigator.push(
                   context,
                   MaterialPageRoute(
                     builder: (context) => OrderAcceptedScreen(),
                   ),
+                )
+                :
+                showDialog(
+                  context: context,
+                  builder: (_) => const OrderFailedDialog(),
                 );
               },
               child: Container(
@@ -211,6 +226,7 @@ class MyBottomSheet extends StatelessWidget {
                 ),
               ),
             ),
+            25.verticalSpace,
           ],
         ),
       ),

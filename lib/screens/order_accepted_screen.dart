@@ -19,21 +19,30 @@ class OrderAcceptedScreen extends StatelessWidget {
             child: Column(
               children: [
                 151.verticalSpace,
-                Image.asset("assets/correct_sign.png",width: 270.w,height: 240,fit: BoxFit.cover,),
-                67.verticalSpace,
-                Text("Your Order has been\naccepted",style: TextStyle(
-                  fontSize: 28.sp,
-                  fontWeight: FontWeight(600)
+                Image.asset(
+                  "assets/correct_sign.png",
+                  width: 270.w,
+                  height: 240,
+                  fit: BoxFit.cover,
                 ),
-                textAlign: TextAlign.center,
+                67.verticalSpace,
+                Text(
+                  "Your Order has been\naccepted",
+                  style: TextStyle(
+                    fontSize: 28.sp,
+                    fontWeight: FontWeight(600),
+                  ),
+                  textAlign: TextAlign.center,
                 ),
                 20.verticalSpace,
-                Text("Your items has been placcd and is on\nit’s way to being processed",style: TextStyle(
-                  fontSize: 16.sp,
-                  fontWeight: FontWeight(400),
-                  color: Color(0xff7C7C7C)
-                ),
-                textAlign: TextAlign.center,
+                Text(
+                  "Your items has been placcd and is on\nit’s way to being processed",
+                  style: TextStyle(
+                    fontSize: 16.sp,
+                    fontWeight: FontWeight(400),
+                    color: Color(0xff7C7C7C),
+                  ),
+                  textAlign: TextAlign.center,
                 ),
                 134.verticalSpace,
                 Container(
@@ -55,10 +64,18 @@ class OrderAcceptedScreen extends StatelessWidget {
                   ),
                 ),
                 25.verticalSpace,
-                Text("Back to home",style:TextStyle(
-                  fontSize: 18.sp,
-                  fontWeight: FontWeight(600)
-                ) ,)
+                GestureDetector(
+                  onTap: () {
+                    Navigator.pop(context);
+                  },
+                  child: Text(
+                    "Back to home",
+                    style: TextStyle(
+                      fontSize: 18.sp,
+                      fontWeight: FontWeight(600),
+                    ),
+                  ),
+                ),
               ],
             ),
           ),

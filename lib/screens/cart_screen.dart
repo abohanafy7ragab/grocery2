@@ -9,6 +9,7 @@ class CartScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    
     return Stack(
       children: [
         SingleChildScrollView(
@@ -61,6 +62,7 @@ class CartScreen extends StatelessWidget {
           left: 25.w,
           child: InkWell(
             onTap: () {
+              
               showModalBottomSheet(
                 // scrollControlDisabledMaxHeightRatio: 600,
                 context: context,
@@ -75,7 +77,6 @@ class CartScreen extends StatelessWidget {
               );
             },
             child: Container(
-              // padding: EdgeInsets.symmetric(horizontal: 25),
               height: 67.h,
               decoration: BoxDecoration(
                 color: Color(0xff53B175),
