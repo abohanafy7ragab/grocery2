@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:grocery/models/product_kind_model.dart';
 import 'package:grocery/screens/beverages.dart';
+import 'package:grocery/screens/filters.dart';
 import 'package:grocery/widgets/products_kind_container.dart';
 
 class ExploreScreen extends StatelessWidget {
@@ -15,9 +16,27 @@ class ExploreScreen extends StatelessWidget {
         child: Column(
           children: [
             SizedBox(height: 8.h),
-            Text(
-              "Find Products",
-              style: TextStyle(fontSize: 20.sp, fontWeight: FontWeight(600)),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                SizedBox(width: 20.w),
+                Text(
+                  "Find Products",
+                  style: TextStyle(
+                    fontSize: 20.sp,
+                    fontWeight: FontWeight(600),
+                  ),
+                ),
+                IconButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (_) => Filters()),
+                    );
+                  },
+                  icon: Icon(Icons.tune),
+                ),
+              ],
             ),
             SizedBox(height: 30.h),
             TextFormField(

@@ -16,3 +16,5 @@
 <img width="867" height="1825" alt="image" src="https://github.com/user-attachments/assets/5d08edd9-9ffd-4d07-82d8-9309947daec8" />
 # checkout screen
 <img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/77e18068-b8d1-4dd9-abc8-2ff7b79b0895" />
+# filters screen
+<img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/03b21aaf-2d2f-4062-b32c-ed44b78f987c" />

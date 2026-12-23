@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:grocery/screens/order_accepted_screen.dart';
 
 class MyBottomSheet extends StatelessWidget {
   const MyBottomSheet({super.key});
@@ -182,20 +183,30 @@ class MyBottomSheet extends StatelessWidget {
               ),
             ),
             SizedBox(height: 26.5.h),
-            Container(
-              height: 67.h,
-              width: double.infinity,
-              decoration: BoxDecoration(
-                color: Color(0xff53B175),
-                borderRadius: BorderRadius.circular(19.r),
-              ),
-              child: Center(
-                child: Text(
-                  "Place Order",
-                  style: TextStyle(
-                    fontSize: 18.sp,
-                    fontWeight: FontWeight(600),
-                    color: Colors.white,
+            GestureDetector(
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => OrderAcceptedScreen(),
+                  ),
+                );
+              },
+              child: Container(
+                height: 67.h,
+                width: double.infinity,
+                decoration: BoxDecoration(
+                  color: Color(0xff53B175),
+                  borderRadius: BorderRadius.circular(19.r),
+                ),
+                child: Center(
+                  child: Text(
+                    "Place Order",
+                    style: TextStyle(
+                      fontSize: 18.sp,
+                      fontWeight: FontWeight(600),
+                      color: Colors.white,
+                    ),
                   ),
                 ),
               ),
