@@ -7,7 +7,7 @@ class MyBottomSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 531.h,
+      // height: 531.h,
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.only(
@@ -184,16 +184,19 @@ class MyBottomSheet extends StatelessWidget {
             SizedBox(height: 26.5.h),
             Container(
               height: 67.h,
+              width: double.infinity,
               decoration: BoxDecoration(
                 color: Color(0xff53B175),
                 borderRadius: BorderRadius.circular(19.r),
               ),
-              child: Text(
-                "Place Order",
-                style: TextStyle(
-                  fontSize: 18.sp,
-                  fontWeight: FontWeight(600),
-                  color: Colors.white,
+              child: Center(
+                child: Text(
+                  "Place Order",
+                  style: TextStyle(
+                    fontSize: 18.sp,
+                    fontWeight: FontWeight(600),
+                    color: Colors.white,
+                  ),
                 ),
               ),
             ),

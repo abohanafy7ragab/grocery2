@@ -40,8 +40,6 @@ dependencies:
   animated_rating_stars: ^1.0.1
   roundcheckbox: ^2.0.5
   flutter_screenutil: ^5.9.3
-  firebase_core: ^5.2.0
-  firebase_auth: ^7.1.0
   flutter_bloc: ^9.1.1
 
 dev_dependencies:

@@ -15,4 +15,4 @@
 # favorite screen 
 <img width="867" height="1825" alt="image" src="https://github.com/user-attachments/assets/5d08edd9-9ffd-4d07-82d8-9309947daec8" />
 # checkout screen
-<img width="855" height="1817" alt="image" src="https://github.com/user-attachments/assets/0b62330b-a4aa-4eaa-b7a2-86d11519771b" />
+<img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/77e18068-b8d1-4dd9-abc8-2ff7b79b0895" />

@@ -64,6 +64,7 @@ class CartScreen extends StatelessWidget {
               showModalBottomSheet(
                 // scrollControlDisabledMaxHeightRatio: 600,
                 context: context,
+                isScrollControlled: true,
                 backgroundColor: Colors.transparent,
                 builder: (context) {
                   return Align(
