@@ -1,5 +1,7 @@
 # splash screen
 <img width="700" height="1480" alt="image" src="https://github.com/user-attachments/assets/eb144072-08d5-42ce-8452-6a6e59e8b0a0" />
+# onbording screen 
+<img width="735" height="1552" alt="image" src="https://github.com/user-attachments/assets/db9ea19e-4ca7-416d-829e-77e5b42fabc3" />
 
 # log in screen
 <img width="955" height="1890" alt="image" src="https://github.com/user-attachments/assets/1d958725-b7d6-4e67-aee0-92a39b0d2c22" />

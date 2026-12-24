@@ -1,22 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:grocery/screens/bottom_nav_bar_screen.dart';
 
 class LogUp extends StatelessWidget {
   const LogUp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return ScreenUtilInit(
-      designSize: const Size(414, 896),
-      minTextAdapt: true,
-      splitScreenMode: true,
-      child: MaterialApp(
-        debugShowCheckedModeBanner: false,
-        home: Scaffold(
-          backgroundColor: Colors.white,
-          body: SafeArea(
-            child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: 25.w),
+    return Scaffold(
+        backgroundColor: Colors.white,
+        body: SafeArea(
+          child: Padding(
+            padding: EdgeInsets.symmetric(horizontal: 25.w),
+            child: SingleChildScrollView(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -36,7 +32,7 @@ class LogUp extends StatelessWidget {
                     style: TextStyle(fontSize: 16.sp),
                   ),
                   SizedBox(height: 40.h),
-
+              
                   ////////// username //////////
                   TextFormField(
                     onTapOutside: (value) {
@@ -49,7 +45,7 @@ class LogUp extends StatelessWidget {
                       ),
                     ),
                   ),
-
+              
                   /////// Email /////////
                   TextFormField(
                     onTapOutside: (value) {
@@ -72,7 +68,7 @@ class LogUp extends StatelessWidget {
                     autovalidateMode: AutovalidateMode.onUserInteraction,
                   ),
                   SizedBox(height: 30.h),
-
+              
                   //////// Password /////////
                   TextFormField(
                     obscureText: true,
@@ -119,9 +115,14 @@ class LogUp extends StatelessWidget {
                     ],
                   ),
                   SizedBox(height: 30.h),
-
+              
                   ///// liog in button //////
                   InkWell(
+                    onTap: () {
+                      Navigator.push(context, 
+                      MaterialPageRoute(builder: (context)=>BottomNavBarScreen())
+                      );
+                    },
                     child: Container(
                       width: double.infinity,
                       height: 67.h,
@@ -143,7 +144,7 @@ class LogUp extends StatelessWidget {
                     ),
                   ),
                   SizedBox(height: 25.h),
-
+              
                   ////// last text //////
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
@@ -152,7 +153,7 @@ class LogUp extends StatelessWidget {
                         "Already have an account? ",
                         style: TextStyle(fontWeight: FontWeight(600)),
                       ),
-
+              
                       Text(
                         "Singup",
                         style: TextStyle(
@@ -167,7 +168,6 @@ class LogUp extends StatelessWidget {
             ),
           ),
         ),
-      ),
-    );
+      );
   }
 }

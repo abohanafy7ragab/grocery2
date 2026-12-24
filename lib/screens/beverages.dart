@@ -9,69 +9,62 @@ class Beverages extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ScreenUtilInit(
-      designSize: const Size(414, 896),
-      minTextAdapt: true,
-      splitScreenMode: true,
-      child: MaterialApp(
-        debugShowCheckedModeBanner: false,
-        home: Scaffold(
-          backgroundColor: Colors.white,
-          body: SafeArea(
-            child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: 25.w),
-              child: Column(
-                children: [
-                  SizedBox(height: 8.h),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      InkWell(
-                        onTap: () {
-                          Navigator.pop(context);
-                        },
-                        child: Icon(Icons.arrow_back_ios),
+    return Scaffold(
+        backgroundColor: Colors.white,
+        body: SafeArea(
+          child: Padding(
+            padding: EdgeInsets.symmetric(horizontal: 25.w),
+            child: Column(
+              children: [
+                SizedBox(height: 8.h),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    InkWell(
+                      onTap: () {
+                        Navigator.pop(context);
+                      },
+                      child: Icon(Icons.arrow_back_ios),
+                    ),
+                    Text(
+                      "Beverages",
+                      style: TextStyle(
+                        fontSize: 20.sp,
+                        fontWeight: FontWeight(600),
                       ),
-                      Text(
-                        "Beverages",
-                        style: TextStyle(
-                          fontSize: 20.sp,
-                          fontWeight: FontWeight(600),
-                        ),
-                      ),
-                      InkWell(
-                        onTap: () {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(builder: (context) => Filters()),
-                          );
-                        },
-                        child: Icon(Icons.flip_camera_android),
-                      ),
-                    ],
-                  ),
-                  SizedBox(height: 30.h),
-                  Wrap(
-                    alignment: WrapAlignment.center,
-                    runAlignment: WrapAlignment.center,
-                    spacing: 10.w,
-                    runSpacing: 10.h,
-                    children: [
-                      ProductContainer(product: products[0]),
-                      ProductContainer(product: products[1]),
-                      ProductContainer(product: products[2]),
-                      ProductContainer(product: products[3]),
-                      ProductContainer(product: products[4]),
-                      ProductContainer(product: products[5]),
-                    ],
-                  ),
-                ],
-              ),
+                    ),
+                    InkWell(
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (context) => Filters()),
+                        );
+                      },
+                      child: Icon(Icons.flip_camera_android),
+                    ),
+                  ],
+                ),
+                SizedBox(height: 30.h),
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  runAlignment: WrapAlignment.center,
+                  spacing: 10.w,
+                  runSpacing: 10.h,
+                  children: [
+                    ProductContainer(product: products[0]),
+                    ProductContainer(product: products[1]),
+                    ProductContainer(product: products[2]),
+                    ProductContainer(product: products[3]),
+                    ProductContainer(product: products[4]),
+                    ProductContainer(product: products[5]),
+                  ],
+                ),
+              ],
             ),
           ),
         ),
-      ),
-    );
+      )
+    ;
   }
 }
 
